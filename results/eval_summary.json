@@ -1,0 +1,52 @@
+{
+  "total_scenarios": 36,
+  "router": {
+    "bm25_legacy": {
+      "top1_pct": 63.9,
+      "top3_pct": 72.2,
+      "colloquial_top1_pct": 85.7,
+      "multilingual_top1_pct": 0.0
+    },
+    "hybrid_upgraded": {
+      "top1_pct": 100.0,
+      "top3_pct": 100.0,
+      "colloquial_top1_pct": 100.0,
+      "colloquial_top3_pct": 100.0,
+      "multilingual_top1_pct": 100.0,
+      "multilingual_top3_pct": 100.0
+    }
+  },
+  "validator": {
+    "raw_hard_pass_pct": 77.8,
+    "after_deterministic_fix_pct": 100.0,
+    "after_ai_fallback_pct": 100.0
+  },
+  "appeal_classifier": {
+    "overall_acc_pct": 100.0,
+    "per_ground_acc_pct": {
+      "no_reply": 100.0,
+      "incomplete_or_evasive": 100.0,
+      "section_8_rejection": 100.0,
+      "unreasonable_fee": 100.0,
+      "wrongful_transfer_refusal": 100.0
+    }
+  },
+  "latency_ms": {
+    "analyze": {
+      "p50": 0.38,
+      "p95": 1.76
+    },
+    "route": {
+      "p50": 0.33,
+      "p95": 0.67
+    },
+    "draft_validate": {
+      "p50": 0.23,
+      "p95": 0.33
+    },
+    "appeal": {
+      "p50": 0.02,
+      "p95": 0.02
+    }
+  }
+}

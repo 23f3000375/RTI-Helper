@@ -1,0 +1,155 @@
+[
+ {
+  "id": "road-repair",
+  "title": "Broken road or pothole",
+  "triggers": ["road", "pothole", "potholes", "broken road", "damaged road", "tar", "pavement", "footpath", "street repair", "highway toll", "fastag", "सड़क", "गड्ढा", "சாலை"],
+  "authority_ids": ["tn-gcc", "central-nhai"],
+  "topic": "Repair of the road at [location]",
+  "questions": [
+   "Please provide a certified copy of the complaint register entries and action-taken reports for complaints about the road at [location] since [period].",
+   "Please provide the work order, estimate and sanctioned amount for any repair or relaying of the road at [location] in the last 3 years.",
+   "Please provide the name of the contractor and the dates of start and completion of that work, with the completion or measurement certificate.",
+   "Please provide copies of inspection reports and quality-test records for that work.",
+   "Please provide the name and designation of the officer responsible for maintaining the road at [location]."
+  ],
+  "pitfalls": [
+   "Do not ask why the road has not been repaired; ask for the records instead",
+   "Name the exact street and ward or zone"
+  ],
+  "sections": ["2(f)", "6(1)", "7(1)"],
+  "reviewed": true
+ },
+ {
+  "id": "water-sewage",
+  "title": "Water supply or sewage problem",
+  "triggers": ["water", "water supply", "sewage", "sewer", "drainage", "metro water", "tanker", "leak", "no water", "पानी", "सीवेज", "குடிநீர்", "சாக்கடை"],
+  "authority_ids": ["tn-cmwssb", "tn-gcc"],
+  "topic": "Water supply or sewage services at [location]",
+  "questions": [
+   "Please provide a certified copy of the complaints received about water supply or sewage at [location] since [period], with the action taken on each.",
+   "Please provide the scheduled supply timings and quantity sanctioned for [location], with the supply log or register for [period].",
+   "Please provide work orders and sanctioned amounts for any pipeline or sewer work at [location] in the last 3 years.",
+   "Please provide the name and designation of the officer responsible for water supply and sewage at [location]."
+  ],
+  "pitfalls": [
+   "Specify the area or ward",
+   "Ask for registers and logs, not explanations"
+  ],
+  "sections": ["2(f)", "6(1)", "7(1)"],
+  "reviewed": true
+ },
+ {
+  "id": "electricity",
+  "title": "Electricity connection, bill or outage",
+  "triggers": ["electricity", "eb", "power cut", "bill", "meter", "tneb", "tangedco", "tnpdcl", "transformer", "connection", "outage", "बिजली", "மின்சாரம்"],
+  "authority_ids": ["tn-electricity"],
+  "topic": "Electricity service at [location]",
+  "questions": [
+   "Please provide a certified copy of my application for [connection / meter change / complaint] dated [date] with the file notings and orders on it.",
+   "Please provide the dates on which each stage of processing took place and the name and designation of the officer who handled each stage.",
+   "Please provide the prescribed timeline under the utility's service standards for this service, with a copy of the order or regulation that fixes it.",
+   "Please provide the meter reading and billing records for [consumer number] for [period]."
+  ],
+  "pitfalls": [
+   "Include the consumer or application number",
+   "Billing disputes may need the consumer forum as well as RTI"
+  ],
+  "sections": ["2(f)", "6(1)", "7(1)"],
+  "reviewed": true
+ },
+ {
+  "id": "pension-delay",
+  "title": "Pension or retirement dues delayed",
+  "triggers": ["pension", "pensioner", "retirement", "gratuity", "family pension", "arrears", "commutation", "पेंशन", "ஓய்வூதியம்"],
+  "authority_ids": ["tn-pension", "central-epfo"],
+  "topic": "Status of pension or retirement dues for [name or PPO number]",
+  "questions": [
+   "Please provide a certified copy of the file notings showing the movement of my pension or dues case [reference number] since [date].",
+   "Please provide the date on which the case was received in each section and the date on which it was forwarded, with the name and designation of each officer who handled it.",
+   "Please provide the prescribed time limit for sanctioning pension in such cases, with a copy of the rule or order that fixes it.",
+   "Please provide the present status of the case and the date by which payment will be made, as recorded in the file."
+  ],
+  "pitfalls": [
+   "Give the PPO or file number",
+   "Ask for file notings, not for an explanation of the delay"
+  ],
+  "sections": ["2(f)", "6(1)", "7(1)"],
+  "reviewed": true
+ },
+ {
+  "id": "passport-status",
+  "title": "Passport application delay",
+  "triggers": ["passport", "police verification", "reissue", "tatkal", "tatkaal", "passport delay", "पासपोर्ट", "பாஸ்போர்ட்"],
+  "authority_ids": ["central-passport"],
+  "topic": "Status of passport application [file number]",
+  "questions": [
+   "Please provide the present status of my application file number [file number] with a copy of the file notings.",
+   "Please provide the date the police verification report was requested and received, with a copy of the report forwarded.",
+   "Please provide the prescribed time limit for issuing a passport after submission, with a copy of the order or manual that fixes it.",
+   "Please provide the name and designation of the officer currently handling my application."
+  ],
+  "pitfalls": [
+   "File number is essential",
+   "Third-party verification reports may be partly exempt"
+  ],
+  "sections": ["2(f)", "6(1)", "7(1)", "8(1)"],
+  "reviewed": true
+ },
+ {
+  "id": "epfo-claim",
+  "title": "EPFO / PF claim pending",
+  "triggers": ["pf", "provident fund", "epfo", "uan", "claim", "withdrawal", "settlement", "form 19", "payslip deduction", "पीएफ", "भविष्य निधि", "பிஎஃப்"],
+  "authority_ids": ["central-epfo"],
+  "topic": "Status of PF claim [claim number]",
+  "questions": [
+   "Please provide a certified copy of the file notings and the date of each action on my claim number [claim number] submitted on [date].",
+   "Please provide the reasons recorded in the file for any objection, query or rejection raised on the claim, with the date it was communicated to me.",
+   "Please provide the prescribed time limit for settling such claims, with a copy of the circular or rule that fixes it.",
+   "Please provide the name and designation of the officer who last handled the claim."
+  ],
+  "pitfalls": [
+   "Quote the UAN and claim number",
+   "Ask for records of objections, not an explanation"
+  ],
+  "sections": ["2(f)", "6(1)", "7(1)"],
+  "reviewed": true
+ },
+ {
+  "id": "income-tax-refund",
+  "title": "Income tax refund not received",
+  "triggers": ["income tax", "itr", "tax refund", "refund", "tds", "26as", "assessment", "pan", "आयकर", "रिफंड", "வருமான வரி"],
+  "authority_ids": ["central-income-tax"],
+  "topic": "Status of income tax refund for assessment year [year]",
+  "questions": [
+   "Please provide the present status of the refund for my return acknowledgement number [number] for assessment year [year], with a copy of the processing record.",
+   "Please provide the date on which the return was processed and the date on which the refund was issued or held, with reasons recorded in the file.",
+   "Please provide the prescribed time limit for issuing refunds after processing, with a copy of the rule or circular that fixes it.",
+   "Please provide the name and designation of the officer who processed the return."
+  ],
+  "pitfalls": [
+   "Give the acknowledgement number and assessment year",
+   "Personal tax data of other people is exempt"
+  ],
+  "sections": ["2(f)", "6(1)", "7(1)", "8(1)"],
+  "reviewed": true
+ },
+ {
+  "id": "ration-card",
+  "title": "Ration card application or correction",
+  "triggers": ["ration card", "ration", "pds", "fair price shop", "smart card", "civil supplies", "राशन", "ரேஷன்"],
+  "authority_ids": ["tn-civil-supplies"],
+  "topic": "Ration card application [number]",
+  "questions": [
+   "Please provide a certified copy of the file notings and orders on my ration card application [number] submitted on [date].",
+   "Please provide the dates of field verification and the name and designation of the officer who carried it out, with a copy of the report.",
+   "Please provide the prescribed time limit for disposing of ration card applications, with a copy of the order that fixes it.",
+   "Please provide the present status of the application as recorded in the file."
+  ],
+  "pitfalls": [
+   "Quote the application number",
+   "Do not ask who is eligible; ask for the record of the decision"
+  ],
+  "sections": ["2(f)", "6(1)", "7(1)"],
+  "reviewed": true
+ }
+]

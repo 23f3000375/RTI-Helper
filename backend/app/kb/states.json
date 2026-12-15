@@ -1,0 +1,62 @@
+{
+  "central": {
+    "label": "Central Government bodies",
+    "fee_inr": 10,
+    "payment": "Online at rtionline.gov.in (UPI, net banking, card), or offline by Indian Postal Order (IPO), demand draft, banker's cheque or cash against receipt payable to the Accounts Officer of the public authority (Rule 3, RTI Rules, 2012).",
+    "word_limit": 500,
+    "portal": "https://rtionline.gov.in",
+    "first_appeal_fee_inr": 0,
+    "confidence": "high",
+    "verified": true
+  },
+  "tamil_nadu": {
+    "label": "Tamil Nadu",
+    "fee_inr": 10,
+    "payment": "Online at rtionline.tn.gov.in (for listed departments; 3,000-character portal box or attach PDF), or offline under Rule 3(a) of the Tamil Nadu RTI (Fees) Rules, 2005 by Rs 10 court-fee stamp affixed on the application, demand draft, banker's cheque, cash against receipt, or Treasury Challan (Head of Account DPC 0070-60-118-AA-0005). Do NOT use an Indian Postal Order (IPO) for Tamil Nadu state bodies.",
+    "word_limit": null,
+    "portal": "https://rtionline.tn.gov.in",
+    "first_appeal_fee_inr": 0,
+    "confidence": "high",
+    "verified": true
+  },
+  "karnataka": {
+    "label": "Karnataka",
+    "fee_inr": 10,
+    "payment": "Online at rtionline.karnataka.gov.in (for listed state offices), or offline under Rule 4(1) of the Karnataka RTI Rules, 2005 by Indian Postal Order, demand draft, banker's cheque, Treasury challan or cash against receipt.",
+    "word_limit": 150,
+    "portal": "https://rtionline.karnataka.gov.in",
+    "first_appeal_fee_inr": 0,
+    "confidence": "high",
+    "verified": true
+  },
+  "maharashtra": {
+    "label": "Maharashtra",
+    "fee_inr": 10,
+    "payment": "Online at rtionline.maharashtra.gov.in, or offline by Rs 10 court-fee stamp, cash against receipt, demand draft or banker's cheque under the Maharashtra RTI Rules, 2005 (note: First Appeal in Maharashtra carries a Rs 20 court-fee stamp).",
+    "word_limit": 150,
+    "portal": "https://rtionline.maharashtra.gov.in",
+    "first_appeal_fee_inr": 20,
+    "confidence": "high",
+    "verified": true
+  },
+  "delhi": {
+    "label": "Delhi (GNCTD)",
+    "fee_inr": 10,
+    "payment": "Online at rtionline.delhi.gov.in, or offline by Indian Postal Order, demand draft, banker's cheque or cash against receipt.",
+    "word_limit": 500,
+    "portal": "https://rtionline.delhi.gov.in",
+    "first_appeal_fee_inr": 0,
+    "confidence": "high",
+    "verified": true
+  },
+  "default": {
+    "label": "Other states (Central bodies routed directly; verify state rules for state bodies)",
+    "fee_inr": 10,
+    "payment": "Central bodies accept Rs 10 at rtionline.gov.in or by IPO/DD. State-level fees and payment modes vary by state RTI rules; confirm on your state Information Commission website before paying.",
+    "word_limit": 500,
+    "portal": "https://rtionline.gov.in",
+    "first_appeal_fee_inr": 0,
+    "confidence": "medium",
+    "verified": true
+  }
+}

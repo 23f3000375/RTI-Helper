@@ -131,11 +131,15 @@ class Pool:
             return cls([MockProvider()])
         ps: list[Provider] = []
         for name, (url, key_env, w) in _KNOWN.items():
-            key, up = os.getenv(key_env), name.upper()
+            up = name.upper()
             q, c = os.getenv(f"{up}_MODEL_QUALITY"), os.getenv(f"{up}_MODEL_CHEAP")
-            if key and (q or c):
-                url = url.replace("{CF_ACCOUNT_ID}", os.getenv("CF_ACCOUNT_ID", ""))
-                ps.append(Provider(name, url, key, q, c, float(os.getenv(f"{up}_WEIGHT", w))))
+            url = url.replace("{CF_ACCOUNT_ID}", os.getenv("CF_ACCOUNT_ID", ""))
+            for idx, env_k in enumerate((key_env, f"{key_env}_BACKUP")):
+                key = os.getenv(env_k)
+                if key and (q or c):
+                    weight = float(os.getenv(f"{up}_WEIGHT", w)) * (1.0 if idx == 0 else 0.5)
+                    pname = name if idx == 0 else f"{name}-backup"
+                    ps.append(Provider(pname, url, key, q, c, weight))
         om = os.getenv("OLLAMA_MODEL")
         if om:
             ps.append(Provider("ollama", os.getenv("OLLAMA_BASE_URL", "http://localhost:11434/v1"), None, om, om, 0.2, json_mode=False))

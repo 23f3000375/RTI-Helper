@@ -12,6 +12,9 @@ Describe a civic or administrative problem in plain English, Hindi, or Tamil. **
 
 ![RTI-Helper Civic Filing & Appeal Workbench](results/workbench_preview.png)
 
+> [!NOTE]
+> **Free-Tier API Keys & Forking:** When deployed on free-tier LLM keys (`GROQ_API_KEY`, `GROQ_API_KEY_BACKUP`, `GEMINI_API_KEY`, `GEMINI_API_KEY_BACKUP`), rate limits or cold starts may occur. **Fork [`23f3000375/RTI-Helper`](https://github.com/23f3000375/RTI-Helper)** and deploy with [`render.yaml`](render.yaml) using your own keys in `backend/.env` (or run in zero-key `LLM_PROVIDER=mock` mode).
+
 ## Architecture & Resilient Zero-Key Service Ladder
 
 ```mermaid
